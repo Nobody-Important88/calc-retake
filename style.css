@@ -1,0 +1,75 @@
+body{
+    display: flex;
+    margin: 0;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right bottom, rgb(201, 201, 201),rgb(245, 168, 255));
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.calc{
+    background-color: white;
+    height: 500px;
+    width: 400px;
+    padding: 20px;
+    border: solid;
+    box-shadow: 0 10px;
+    border-radius: 10px;
+
+
+}
+#display{
+    width: 100%;
+    padding: 10px;
+    height: 80px;
+    box-sizing: border-box;
+    font-size: 24px;
+    border: solid ;
+    margin-bottom: 30px;
+    margin-top: 20px;
+
+    border-radius: 10px;
+
+
+}
+.buttons{
+    display: grid;
+    gap: 10px;    
+    color: blue;
+    grid-template-columns: repeat(4, 1fr);
+
+}
+
+button{
+    background-color: grey;
+    font-size: 20px;
+    cursor: pointer;
+    width: 90px;
+    height: 80px;
+    font-size: 24px;
+    border-radius: 10px;
+}
+
+button:nth-child(n){
+    background-color: grey ;
+}
+button:nth-child(4n){
+    background-color: orange;
+}
+button:nth-child(14){
+    background-color: red ;
+}
+button:nth-child(15){
+    background-color: green;
+}
+button:hover{
+    box-shadow: 0 4px 8px;
+
+}
+button:active{
+    box-shadow: 0 4px 8px;
+
+}
+
+
